@@ -68,3 +68,27 @@ body{background:#f4f4f5;color:#17181c}::selection{background:#e32936;color:#fff}
 
 /* Landing artwork: no floating white caption. */
 .orbit-tag{display:none!important}
+
+/* Language switch and transport request panel */
+.lang-switch{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff55;border-radius:999px;padding:8px 16px;color:#fff;background:#ffffff12;font-weight:700;white-space:nowrap;transition:background .2s,border-color .2s}
+.lang-switch:hover,.lang-switch:focus-visible{background:#b92335;border-color:#ff6674}
+.navin{gap:12px}.navin .brand{min-width:0}.navin .lang-switch{flex-shrink:0}
+.quote-panel{background:#fff;border:1px solid #e4e5e9;border-radius:26px;padding:clamp(20px,3vw,38px);box-shadow:0 24px 70px #18202c18;position:relative;overflow:hidden}
+.quote-panel:before{content:'';position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#ad1829,#ff5263,#d51b32)}
+.quote-head{margin-bottom:22px}.quote-kicker{font-size:.8rem;font-weight:800;letter-spacing:.06em;color:#b71d30}.quote-head h3{font-size:1.65rem;margin:6px 0}.quote-head p,.quote-note{color:#59616d;font-size:.9rem}
+.quote-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.quote-fields .full{grid-column:1/-1}.quote-fields label{display:flex;flex-direction:column;gap:7px;font-weight:700;font-size:.92rem}
+.quote-fields input,.quote-fields select,.quote-fields textarea{width:100%;min-width:0;border:1px solid #cfd4dc;background:#f8f9fb;border-radius:12px;padding:13px;font:inherit;color:#171b22;transition:border-color .2s,box-shadow .2s}
+.quote-fields :is(input,select,textarea):focus{outline:none;border-color:#d6293e;box-shadow:0 0 0 3px #d6293e22;background:#fff}
+.quote-submit{width:100%;border:0;border-radius:14px;background:linear-gradient(110deg,#b31c30,#e33849);color:white;padding:15px 20px;font:inherit;font-weight:800;cursor:pointer;margin-top:22px;box-shadow:0 8px 22px #c91e3533;transition:transform .2s,box-shadow .2s}
+.quote-submit:hover{transform:translateY(-2px);box-shadow:0 12px 28px #c91e3555}.quote-note{margin:10px 0 0;text-align:center}
+/* Visible, lightweight motion; no content depends on animation completing. */
+@media(prefers-reduced-motion:no-preference){
+ .hero-grid>div:first-child{animation:riseIn .7s ease-out both}
+ .hero-art{animation:artEnter .9s cubic-bezier(.2,.75,.2,1) both}
+ .cards .service{transition:transform .35s cubic-bezier(.2,.75,.2,1),box-shadow .35s,border-color .35s}
+ .cards .service:hover{transform:perspective(900px) translateY(-10px) rotateX(4deg) rotateY(-3deg);box-shadow:0 24px 45px #20263225}
+ @keyframes riseIn{from{opacity:.5;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+ @keyframes artEnter{from{opacity:.6;translate:0 18px}to{opacity:1;translate:0 0}}
+}
+@media(max-width:760px){.quote-fields{grid-template-columns:1fr}.quote-fields .full{grid-column:auto}.navin .brand span{font-size:.85rem}.navin .brand img{width:38px;height:38px}.navin .btn{font-size:.8rem;padding:8px 10px}.lang-switch{padding:7px 10px}.navin{gap:6px}}
+@media(prefers-reduced-motion:reduce){.hero-art,.hero-grid>div:first-child{animation:none!important}.cards .service:hover{transform:none}}

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-PUBLISHED-DOMAIN/sitemap.xml
+Sitemap: https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/sitemap.xml

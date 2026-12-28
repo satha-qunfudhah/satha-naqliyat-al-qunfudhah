@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://YOUR-PUBLISHED-DOMAIN/ with the final live website URL before submitting to Google Search Console. -->
+<!-- Replace https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/ with the final live website URL before submitting to Google Search Console. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://YOUR-PUBLISHED-DOMAIN/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://YOUR-PUBLISHED-DOMAIN/hydraulic.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-PUBLISHED-DOMAIN/accident.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-PUBLISHED-DOMAIN/breakdown.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-PUBLISHED-DOMAIN/new-cars.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-PUBLISHED-DOMAIN/intercity.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-PUBLISHED-DOMAIN/en/index.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/hydraulic.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/accident.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/breakdown.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/new-cars.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/intercity.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/en/index.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/en/index.html</loc></url>
+<url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/en/hydraulic.html</loc></url>
+<url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/en/accident.html</loc></url>
+<url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/en/breakdown.html</loc></url>
+<url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/en/new-cars.html</loc></url>
+<url><loc>https://satha-qunfudhah.github.io/satha-naqliyat-al-qunfudhah/en/intercity.html</loc></url>
 </urlset>
