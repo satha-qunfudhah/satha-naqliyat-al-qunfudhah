@@ -13,7 +13,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(point
  const saveData=!!(navigator.connection&&navigator.connection.saveData);
  const root=new URL('./',base);
  function local(path){
-   if(!path||typeof path!=='string'||!/^media\/[a-z0-9-]+\/[a-z0-9.-]+$/i.test(path)) return '';
+  if(!path||typeof path!=='string'||!/^media\/[a-z0-9-]+\/[a-z0-9 ._-]+$/i.test(path)) return '';
    return new URL(path,root).href;
  }
  document.querySelectorAll('[data-media]').forEach(slot=>{
