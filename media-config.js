@@ -1,32 +1,31 @@
-/* Enable files after adding them. Paths are relative to the website root. */
 window.SATHA_MEDIA = {
   "hero": {
-    "image": "",
+    "image": "media/hero/Hero photo.jpg",
     "video": "",
     "poster": ""
   },
   "hydraulic": {
-    "image": "",
+    "image": "media/hydraulic/Hydraulic photo.jpg",
     "video": "",
     "poster": ""
   },
   "accident": {
-    "image": "",
+    "image": "media/accident/Accident photo.jpg",
     "video": "",
     "poster": ""
   },
   "breakdown": {
-    "image": "",
+    "image": "media/breakdown/Breakdown photo.jpg",
     "video": "",
     "poster": ""
   },
   "new-cars": {
-    "image": "",
+    "image": "media/new-cars/new-cars photo.jpg",
     "video": "",
     "poster": ""
   },
   "intercity": {
-    "image": "",
+    "image": "media/intercity/intercity photo.jpg",
     "video": "",
     "poster": ""
   }
