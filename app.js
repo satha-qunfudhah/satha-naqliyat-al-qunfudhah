@@ -100,7 +100,7 @@ if (
   );
 
   // Supports JPG, WebP and filenames with spaces
-  function local(path) {
+  function local(path){   if(!path || typeof path !== 'string' ||      !/^media\/[a-z0-9-]+\/[a-z0-9 ._-]+$/i.test(path)) return '';   return new URL(path, root).href; } {
     if (
       !path ||
       typeof path !== 'string' ||
