@@ -1,33 +1,15 @@
-# Satha Qunfudhah — Vehicle Towing & Transport
+# Satha Naqliyat Al Qunfudhah
 
-A responsive Arabic-first website for vehicle recovery, towing and transport services in Al Qunfudhah and Al Qouz, Saudi Arabia.
+Static Arabic / English website for GitHub Pages.
 
-## Recommended permanent GitHub repository name
+## Publish
+Upload the contents of this ZIP to the root of the repository, replacing existing files. The root must contain index.html, app.js, style.css, images/, media/, and en/. Do not upload the ZIP itself as the website. Commit changes and allow GitHub Pages to rebuild. In Settings > Pages, publish from the main branch, / (root).
 
-`satha-qunfudhah-towing`
+## Photos
+The six optimized photos are in media/ with lowercase names: hero.webp, hydraulic.webp, accident.webp, breakdown.webp, new-cars.webp, intercity.webp. They are referenced directly in the HTML, including English pages. No media-config.js is needed. Replace a photo using the same filename and format, or update its HTML references.
 
-## Publish with GitHub Pages
+## Contact
+Call and WhatsApp: +966508924889. The quote form opens a prefilled WhatsApp message; it does not send or store form data on a server.
 
-1. Create a **Public** GitHub repository named `satha-qunfudhah-towing`.
-2. Upload the **contents of this project folder** to the repository root (so `index.html` is at the top level).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select **main** and **/(root)**, then save.
-6. Wait for GitHub Pages to publish the site and open the URL shown in Settings → Pages.
-
-## Before launch
-
-- Confirm the phone number and WhatsApp destination in `app.js`.
-- Confirm which services and operating hours are genuinely available.
-- Replace the illustrative hero image with a real fleet photo if one is available.
-- Update the canonical URLs in `sitemap.xml` and `robots.txt` after choosing the live domain.
-- Review `DEPLOYMENT-CHECKLIST.md`.
-
-## Project structure
-
-- `index.html` — Arabic home page
-- `en/index.html` — English home page
-- `style.css` — responsive design and red/charcoal visual identity
-- `app.js` — call, WhatsApp, quote form and motion interactions
-- `images/` — logo and hero artwork
-- Additional service landing pages for hydraulic towing, accident recovery, breakdown assistance, intercity transport and new cars
+## Check
+Open the homepage, each service page and English versions. Test call and WhatsApp links on a suitable device. The site is static and does not include a booking backend.
